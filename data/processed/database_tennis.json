@@ -13987,8 +13987,8 @@
                         "id": 0,
                         "p1": "Burruchaga",
                         "p2": "[7] Ugo Carabelli",
-                        "score": "",
-                        "winner": null
+                        "score": "6-2 2-6 6-3",
+                        "winner": "Burruchaga"
                     },
                     {
                         "id": 1,
@@ -14001,29 +14001,29 @@
                         "id": 2,
                         "p1": "Dzumhur",
                         "p2": "[4] Arnaldi",
-                        "score": "",
-                        "winner": null
+                        "score": "7-6  6-7 7-6",
+                        "winner": "Dzumhur"
                     },
                     {
                         "id": 3,
                         "p1": "Molcan",
                         "p2": "[2] Davidovich Fokina",
-                        "score": "",
-                        "winner": null
+                        "score": "3-6 6-1 6-2",
+                        "winner": "Molcan"
                     }
                 ],
                 "T4": [
                     {
                         "id": 0,
-                        "p1": "TBD",
+                        "p1": "Burruchaga",
                         "p2": "Merida",
                         "score": "",
                         "winner": null
                     },
                     {
                         "id": 1,
-                        "p1": "TBD",
-                        "p2": "TBD",
+                        "p1": "Dzumhur",
+                        "p2": "Molcan",
                         "score": "",
                         "winner": null
                     }
