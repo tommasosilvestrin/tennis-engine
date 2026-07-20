@@ -13451,15 +13451,15 @@
                         "id": 0,
                         "p1": "[1] Bublik",
                         "p2": "Halys",
-                        "score": "",
-                        "winner": null
+                        "score": "7-6 4-6 6-7",
+                        "winner": "Halys"
                     },
                     {
                         "id": 1,
                         "p1": "Shevchenko",
                         "p2": "Stricker",
-                        "score": "",
-                        "winner": null
+                        "score": "7-6 6-2",
+                        "winner": "Shevchenko"
                     },
                     {
                         "id": 2,
@@ -13507,60 +13507,60 @@
                 "T3": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "Halys",
+                        "p2": "Shevchenko",
+                        "score": "6-7 3-6",
+                        "winner": "Shevchenko"
                     },
                     {
                         "id": 1,
                         "p1": "[4] Rinderknech",
                         "p2": "Tsitsipas",
-                        "score": "",
-                        "winner": null
+                        "score": "3-6 6-3 3-6",
+                        "winner": "Tsitsipas"
                     },
                     {
                         "id": 2,
                         "p1": "[7] Collignon",
                         "p2": "[3] Vacherot",
-                        "score": "",
-                        "winner": null
+                        "score": "7-6 4-6 7-5",
+                        "winner": "[7] Collignon"
                     },
                     {
                         "id": 3,
                         "p1": "[6] J.Cerundolo",
                         "p2": "[2] Ruud",
-                        "score": "",
-                        "winner": null
+                        "score": "3-6 7-5 6-2",
+                        "winner": "[6] J.Cerundolo"
                     }
                 ],
                 "T4": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "Shevchenko",
+                        "p2": "Tsitsipas",
+                        "score": "4-6 6-3 3-6",
+                        "winner": "Tsitsipas"
                     },
                     {
                         "id": 1,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "[7] Collignon",
+                        "p2": "[6] J.Cerundolo",
+                        "score": "1-6 7-6 7-5",
+                        "winner": "[7] Collignon"
                     }
                 ],
                 "T5": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "Tsitsipas",
+                        "p2": "[7] Collignon",
+                        "score": "6-4 6-7 6-3",
+                        "winner": "Tsitsipas"
                     }
                 ]
             },
-            "vincitore_assoluto": null
+            "vincitore_assoluto": "Tsitsipas"
         },
         "Bastad (2026)": {
             "anno": 2026,
@@ -13697,15 +13697,15 @@
                         "id": 1,
                         "p1": "De Jong",
                         "p2": "[8] Baez",
-                        "score": "",
-                        "winner": null
+                        "score": "4-6 2-6",
+                        "winner": "[8] Baez"
                     },
                     {
                         "id": 2,
                         "p1": "[3] Tabilo",
                         "p2": "Midon",
-                        "score": "",
-                        "winner": null
+                        "score": "6-4 6-7 6-4",
+                        "winner": "[3] Tabilo"
                     },
                     {
                         "id": 3,
@@ -13747,59 +13747,59 @@
                     {
                         "id": 0,
                         "p1": "[1] Rublev",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p2": "[8] Baez",
+                        "score": "6-1 6-2",
+                        "winner": "[1] Rublev"
                     },
                     {
                         "id": 1,
-                        "p1": "TBD",
+                        "p1": "[3] Tabilo",
                         "p2": "[7] Tirante",
-                        "score": "",
-                        "winner": null
+                        "score": "Walkover",
+                        "winner": "[3] Tabilo"
                     },
                     {
                         "id": 2,
                         "p1": "Vallejo",
                         "p2": "Travaglia",
-                        "score": "",
-                        "winner": null
+                        "score": "7-6 6-2",
+                        "winner": "Vallejo"
                     },
                     {
                         "id": 3,
                         "p1": "[5] Borges",
                         "p2": "[2] Darderi",
-                        "score": "",
-                        "winner": null
+                        "score": "6-7 4-6",
+                        "winner": "[2] Darderi"
                     }
                 ],
                 "T4": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "[1] Rublev",
+                        "p2": "[3] Tabilo",
+                        "score": "6-4 4-6 6-4",
+                        "winner": "[1] Rublev"
                     },
                     {
                         "id": 1,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "Vallejo",
+                        "p2": "[2] Darderi",
+                        "score": "4-6 7-6 3-6",
+                        "winner": "[2] Darderi"
                     }
                 ],
                 "T5": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "[1] Rublev",
+                        "p2": "[2] Darderi",
+                        "score": "6-4 6-3",
+                        "winner": "[1] Rublev"
                     }
                 ]
             },
-            "vincitore_assoluto": null
+            "vincitore_assoluto": "[1] Rublev"
         },
         "Umago (2026)": {
             "anno": 2026,
@@ -14017,28 +14017,28 @@
                         "id": 0,
                         "p1": "Burruchaga",
                         "p2": "Merida",
-                        "score": "",
-                        "winner": null
+                        "score": "4-6 2-6",
+                        "winner": "Merida"
                     },
                     {
                         "id": 1,
                         "p1": "Dzumhur",
                         "p2": "Molcan",
-                        "score": "",
-                        "winner": null
+                        "score": "3-6 6-4 6-3",
+                        "winner": "Dzumhur"
                     }
                 ],
                 "T5": [
                     {
                         "id": 0,
-                        "p1": "TBD",
-                        "p2": "TBD",
-                        "score": "",
-                        "winner": null
+                        "p1": "Merida",
+                        "p2": "Dzumhur",
+                        "score": "6-2 5-7 6-2",
+                        "winner": "Merida"
                     }
                 ]
             },
-            "vincitore_assoluto": null
+            "vincitore_assoluto": "Merida"
         },
         "Brisbane (2026)": {
             "anno": 2026,
